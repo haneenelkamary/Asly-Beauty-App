@@ -11,12 +11,12 @@ dependencies:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-  # --- packages from the course ---
+  
   go_router: ^18.1.0            # navigation + route guard (redirect)
   dio: ^5.11.1                  # HTTP client for Open Beauty Facts
   flutter_riverpod: ^3.5.0      # state management
   shared_preferences: ^2.5.6    # simple settings (language, theme, onboarding)
-  # --- extra packages (reasons in README) ---
+  # --- extra packages 
   hive_ce: ^2.10.0              # structured local database, works on Flutter Web (IndexedDB)
   hive_ce_flutter: ^2.2.0       # Hive.initFlutter()
 
